@@ -1,0 +1,10 @@
+account_reference,counterparty,gl_balance_aed,subledger_balance_aed,age_days,difference,status
+REF-1036,Trade payables,163011.85,170629.39,21,-7617.54,Break
+REF-1033,Prepayments,11467.87,18834.34,21,-7366.47,Break
+REF-1014,Payroll control,117390.75,110653.95,16,6736.8,Break
+REF-1010,Trade payables,38782.37,36467.14,65,2315.23,Break
+REF-1021,Payroll control,134027.3,131918.11,45,2109.19,Break
+REF-1051,Trade payables,159283.72,161176.55,32,-1892.83,Break
+REF-1045,Trade payables,61274.5,62486.14,6,-1211.64,Break
+REF-1034,VAT control,50034.45,49464.06,26,570.39,Break
+REF-1059,VAT control,59201.26,59117.27,64,83.99,Break
