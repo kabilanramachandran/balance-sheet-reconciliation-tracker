@@ -5,8 +5,10 @@
 By **Kabilan Ramachandran** — FP&A Analyst / Senior Accountant · MSc Business Analysis · CIMA in progress (Management Case Study level) · 7+ years UAE & Sri Lanka finance
 Category: Month-End Close & Consolidation · Tools: Python, pandas
 
+> Results first. No decoration, just the numbers.
+
 ![Balance Sheet Reconciliation Tracker — dashboard summary from sample data](outputs/dashboard.png)
-*Dashboard computed from this project's synthetic sample data by running the code — KPI cards, chart and detail view. Not real company results.*
+*Computed from synthetic sample data. No real figures are claimed.*
 
 ![Balance Sheet Reconciliation Tracker — chart from sample data](outputs/chart.png)
 *Chart computed from this project's synthetic sample data by running the code — not real company results.*
